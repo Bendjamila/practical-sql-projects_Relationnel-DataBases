@@ -3,6 +3,7 @@
 -- Student: TERFI_CILINE
 -- Specialty: Cyber Security (SS)
 -- DBMS: MySQL 8+
+-- ( teacher instruction : choose one of tps and work on it.)
 -- ============================================
 
 
